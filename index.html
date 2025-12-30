@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GYMCONTROL - Accesos</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0a2b4e, #1b6ca8);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    a {
+      text-decoration: none;
+      color: #fff;
+      background: #1b6ca8;
+      padding: 12px 25px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      background: #238ac9;
+      transform: scale(1.05);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9em;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <h1>GYMCONTROL - Paneles de acceso</h1>
+  <div class="container">
+    <a href="http://localhost/gimcontrol/GIMNASIO/login_gim.php">Acceso Gimnasio</a>
+    <a href="http://localhost/gimcontrol/admin/login_admin.php">Acceso Administrador</a>
+    <a href="http://localhost/gimcontrol/cliente_qr.php">Acceso Clientes QR</a>
+  </div>
+
+  <footer>© 2025 GYMCONTROL</footer>
+</body>
+</html>

@@ -1,0 +1,123 @@
+/* === ESTILO GENERAL GYMCONTROL === */
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #1e1e1e;
+    color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* --- TITULOS --- */
+h2 {
+    color: #00aaff;
+    margin-top: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+h3 {
+    color: #ffcc00;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+/* --- FORMULARIO --- */
+form {
+    background-color: #2b2b2b;
+    display: inline-block;
+    padding: 25px 35px;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 170, 255, 0.4);
+}
+
+form input {
+    width: 250px;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    background-color: #3b3b3b;
+    color: #fff;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    box-shadow: 0 0 8px #00aaff;
+    background-color: #444;
+}
+
+button {
+    width: 200px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #00aaff;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #ffcc00;
+    color: #1e1e1e;
+    transform: scale(1.05);
+}
+
+/* --- TABLA --- */
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: #2b2b2b;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.3);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    color: #f4f4f4;
+}
+
+th {
+    background-color: #00aaff;
+    color: #1e1e1e;
+    font-weight: 700;
+}
+
+tr:nth-child(even) {
+    background-color: #333;
+}
+
+a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #00aaff;
+    text-decoration: underline;
+}
+
+/* --- SCROLLBAR --- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: #00aaff;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #ffcc00;
+}

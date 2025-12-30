@@ -1,0 +1,218 @@
+/* ==== ESTILOS GYMCONTROL - dashboard gris moderno ==== */
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+  background: url("../img/IMG_0193.jpeg") no-repeat center center/cover;
+  min-height: 100vh;
+  color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-weight: 600;
+  text-shadow: 1px 1px 3px #000;
+}
+
+/* HEADER */
+header {
+  margin-top: 30px;
+  margin-bottom: 25px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+}
+header h2 {
+  font-size: 50px;
+  font-weight: 900;
+  color: #ffffff; /* negro intenso */
+  text-shadow: 2px 2px 8px #000000; /* sombra gris clara */
+}
+.top-buttons button {
+  margin-left: 10px;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 10px 18px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.4);
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+}
+.top-buttons button:hover {
+  opacity: 0.9;
+}
+.top-buttons button.logout {
+  background: linear-gradient(135deg, #000000, #333); /* tonos gris oscuro */
+  color: #fff;
+}
+.top-buttons button.logout:hover {
+  background: linear-gradient(135deg, #444, #222);
+}
+.top-buttons button:not(.logout) {
+  background: linear-gradient(135deg, #000000, #555); /* gris medio */
+  color: #fff;
+}
+.top-buttons button:not(.logout):hover {
+  background: linear-gradient(135deg, #999, #666);
+}
+
+/* MENSAJES */
+.mensaje {
+  background: rgb(255, 255, 255);
+  color: #333;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-shadow: 1px 1px 2px #000;
+}
+
+/* TABLA CLIENTES */
+.tabla-container {
+  width: 100%;
+  max-width: 1200px;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(50,50,50,0.85);
+  border-radius: 12px;
+  overflow: hidden;
+  color: #f5f5f5;
+  text-align: center;
+}
+th {
+  background-color: rgba(40,40,40,0.9);
+  color: #ddd;
+  font-weight: 700;
+  padding: 12px;
+  text-shadow: 1px 1px 2px #000;
+}
+td {
+  padding: 10px 8px;
+}
+tr:nth-child(even) {
+  background-color: rgba(35,35,35,0.8);
+}
+tr.vencido {
+  background-color: rgba(180,50,50,0.2) !important;
+  color: #e0b080;
+}
+
+/* IMÁGENES */
+td img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #555;
+  box-shadow: 0 0 8px rgba(0,0,0,0.5);
+}
+
+/* BOTONES DE ACCIÓN */
+td button {
+  margin: 2px;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 6px 10px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(0,0,0,0.4);
+}
+td button:nth-child(1) { /* editar */
+  background: linear-gradient(135deg, #888, #555);
+  color: #fff;
+}
+td button:nth-child(1):hover {
+  background: linear-gradient(135deg, #999, #666);
+}
+td button:nth-child(2) { /* eliminar */
+  background: linear-gradient(135deg, #555, #333);
+  color: #fff;
+}
+td button:nth-child(2):hover {
+  background: linear-gradient(135deg, #666, #444);
+}
+td button:nth-child(3) { /* renovar */
+  background: linear-gradient(135deg, #777, #444);
+  color: #fff;
+}
+td button:nth-child(3):hover {
+  background: linear-gradient(135deg, #888, #555);
+}
+
+/* MODAL NUEVO CLIENTE */
+.modal {
+  display: none;
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  justify-content:center;
+  align-items:center;
+  background: rgba(0,0,0,0.7);
+}
+.modal-content {
+  background: rgba(35,35,35,0.95);
+  border: 3px solid #555;
+  padding: 35px;
+  border-radius: 20px;
+  width: 420px;
+  color: #444444;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+  animation: zoomIn 0.4s ease;
+}
+.modal-content h3 {
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+.modal-content input, .modal-content select, .modal-content textarea, .modal-content button.guardar {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 2px solid #555;
+  background: rgba(255,255,255,0.05);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  outline: none;
+  transition: 0.3s;
+}
+.modal-content input:focus, .modal-content select:focus, .modal-content textarea:focus {
+  border-color: #777;
+  box-shadow: 0 0 10px rgba(200,200,200,0.5);
+}
+.modal-content textarea { resize: none; }
+.modal-content button.guardar {
+  background: linear-gradient(135deg, #888, #555);
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+.modal-content button.guardar:hover {
+  background: linear-gradient(135deg, #999, #666);
+}
+
+/* CERRAR MODAL */
+#cerrarModal {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #222;
+}
+
+/* ANIMACIÓN MODAL */
+@keyframes zoomIn {
+  from { transform: scale(0.4); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
